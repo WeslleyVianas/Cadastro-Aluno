@@ -1,0 +1,11 @@
+import express from "express";
+import AlunoController from "../controllers/alunoController.js";
+const router = express.Router();
+router.get("/alunos/medias", AlunoController.medias);
+router.get("/alunos/aprovados", AlunoController.aprovados);
+router.get("/alunos", AlunoController.listarAlunos);
+router.get("/alunos/:id", AlunoController.recuperarAlunoPorId);
+router.post("/alunos", AlunoController.cadastrarAluno);
+router.put("/alunos/:id", AlunoController.atualizarAluno);
+router.delete("/alunos/:id", AlunoController.apagarAluno);
+export default router;
